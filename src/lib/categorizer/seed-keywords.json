@@ -1,0 +1,52 @@
+{
+  "cat-food": [
+    "swiggy", "zomato", "restaurant", "cafe", "coffee", "tea", "chai", "biryani",
+    "pizza", "burger", "dosa", "idli", "lunch", "dinner", "breakfast", "brunch",
+    "bakery", "cake", "icecream", "bluetokai", "thirdwave", "starbucks", "darshini",
+    "kfc", "mcdonalds", "dominos", "subway", "bar", "pub", "drinks", "snacks"
+  ],
+  "cat-transport": [
+    "uber", "ola", "rapido", "auto", "cab", "taxi", "metro", "bus", "train",
+    "fuel", "petrol", "diesel", "parking", "toll", "fastag", "shell", "hpcl",
+    "bpcl", "indianoil", "commute", "rickshaw", "namma"
+  ],
+  "cat-bills": [
+    "rent", "electricity", "wifi", "broadband", "internet", "recharge", "mobile",
+    "airtel", "jio", "act", "fibernet", "bescom", "water", "gas", "cylinder",
+    "maintenance", "society", "insurance", "emi", "utility", "postpaid", "dth"
+  ],
+  "cat-groceries": [
+    "bigbasket", "blinkit", "zepto", "instamart", "groceries", "grocery",
+    "vegetables", "veggies", "fruits", "milk", "bread", "eggs", "paneer",
+    "supermarket", "dmart", "reliance", "fresh", "dairy", "pantry", "rice", "atta"
+  ],
+  "cat-shopping": [
+    "amazon", "flipkart", "myntra", "ajio", "uniqlo", "zara", "h&m", "nike",
+    "adidas", "shoes", "shirt", "jeans", "clothes", "apparel", "electronics",
+    "ikea", "decathlon", "nykaa", "cosmetics", "gift", "watch", "bag"
+  ],
+  "cat-health": [
+    "pharmacy", "apollo", "medplus", "1mg", "pharmeasy", "doctor", "clinic",
+    "hospital", "dentist", "medicine", "tablets", "vitamins", "lab", "test",
+    "gym", "cult", "fitness", "yoga", "therapy", "optical", "glasses"
+  ],
+  "cat-entertainment": [
+    "netflix", "spotify", "prime", "hotstar", "youtube", "movie", "cinema",
+    "pvr", "inox", "bookmyshow", "concert", "tickets", "game", "steam",
+    "playstation", "bowling", "club", "event", "show"
+  ],
+  "cat-education": [
+    "book", "books", "kindle", "udemy", "coursera", "course", "tuition",
+    "workshop", "seminar", "stationery", "notebook", "pen", "blossom",
+    "sapna", "crossword", "certification", "exam", "fee"
+  ],
+  "cat-travel": [
+    "flight", "indigo", "airindia", "vistara", "makemytrip", "goibibo",
+    "irctc", "hotel", "airbnb", "oyo", "hostel", "resort", "stay",
+    "luggage", "visa", "passport", "trip", "vacation", "redbus"
+  ],
+  "cat-misc": [
+    "laundry", "dryclean", "haircut", "salon", "barber", "repair", "courier",
+    "post", "donation", "charity", "tip", "cash", "atm", "misc"
+  ]
+}
